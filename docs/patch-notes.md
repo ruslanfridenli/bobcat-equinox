@@ -3,3 +3,4 @@
 - patch 8 — xenon blaze — token vitals
 - patch 9 — xenon blaze — token vitals
 - patch 10 — xenon blaze — token vitals
+- patch 11 — xenon blaze — token vitals
