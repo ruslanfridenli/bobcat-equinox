@@ -39,3 +39,4 @@
 - patch 44 — xenon blaze — token vitals
 - patch 45 — xenon blaze — token vitals
 - patch 46 — xenon blaze — token vitals
+- patch 47 — xenon blaze — token vitals
