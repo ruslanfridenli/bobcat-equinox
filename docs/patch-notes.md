@@ -16,3 +16,4 @@
 - patch 21 — xenon blaze — token vitals
 - patch 22 — xenon blaze — token vitals
 - patch 23 — xenon blaze — token vitals
+- patch 24 — xenon blaze — token vitals
