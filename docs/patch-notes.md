@@ -10,3 +10,4 @@
 - patch 15 — xenon blaze — token vitals
 - patch 16 — xenon blaze — token vitals
 - patch 17 — xenon blaze — token vitals
+- patch 18 — xenon blaze — token vitals
